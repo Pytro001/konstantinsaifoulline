@@ -3,6 +3,8 @@
   "directoryListing": false,
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
+    { "source": "/about", "destination": "/about/index.html" },
+    { "source": "/about/", "destination": "/about/index.html" },
     { "source": "/sponsor", "destination": "/sponsor/index.html" },
     { "source": "/sponsor/", "destination": "/sponsor/index.html" },
     { "source": "/library", "destination": "/library/index.html" },
