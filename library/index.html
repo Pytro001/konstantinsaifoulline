@@ -145,10 +145,25 @@
     @media (prefers-reduced-motion: reduce) {
       .cover, .book { transition: none; }
     }
+      .header{position:absolute;top:0;left:0;right:0;z-index:5;min-height:62px;display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:0 clamp(1rem,3vw,2.5rem)}
+    .header .logo{font-family:'Barlow Condensed','Arial Narrow',sans-serif;font-size:1.17rem;font-weight:900;letter-spacing:-.04em;line-height:.72;text-transform:uppercase}
+    .header .logo span{display:block}
+    .header .nav{display:flex;gap:clamp(1.2rem,3vw,2.6rem)}
+    .header .nav a{font-size:.68rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+    .header .nav a[aria-current]{text-decoration:underline;text-underline-offset:4px}
+    @media(max-width:700px){.header{gap:.8rem}.header .nav{gap:.9rem}.header .nav a{font-size:.6rem}}@media(max-width:420px){.header .logo{font-size:1rem}.header .nav{gap:.6rem}.header .nav a{font-size:.54rem;letter-spacing:.02em}}
   </style>
 </head>
 <body>
-  <a class="back" href="/">← Podcast</a>
+  <header class="header">
+    <a class="logo" href="/" aria-label="Konstantin Saifoulline home"><span>Konstantin</span><span>Saifoulline</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/#episodes">Podcast</a>
+      <a href="/about">About</a>
+      <a href="/sponsor">Sponsors</a>
+      <a href="/library" aria-current="page">Library</a>
+    </nav>
+  </header>
   <main>
     <section class="runway" id="runway" aria-label="Books">
       <div class="stage">
