@@ -16,6 +16,8 @@ const CORS: Record<string, string> = {
 };
 
 const KNOWN_VIDEO_IDS: Record<string, string> = {
+  'what it takes to bring manufacturing back to america aaron ong spacex tesla blue origin': '_b97_gMxvTY',
+  'nvidia vs google tpu who actually wins turing award winner david patterson': '3APj4tZ3w8E',
   'china is out building america here s the fix matt parlmer genfab': 'lBeoQXAPJJY',
   'most hardware startups die the same way deep tech vc pearse coyle': 'iRUlSGn4qNo',
   'ml pioneer since 1980 why ai still breaks on anything new tom dietterich': 'j6yWBmVGwp0',
