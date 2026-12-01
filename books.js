@@ -66,6 +66,7 @@ const BOOKS = [
   { id: 'the-almanack-of-naval-ravikant', title: 'The Almanack of Naval Ravikant', author: 'Eric Jorgenson', notes: '' },
   { id: 'foundation', title: 'Foundation', author: 'Isaac Asimov', notes: '' },
   { id: 'i-robot', title: 'I, Robot', author: 'Isaac Asimov', notes: '' },
+  { id: 'the-caves-of-steel', title: 'The Caves of Steel', author: 'Isaac Asimov', notes: '' },
   { id: 'rocket-propulsion-elements', title: 'Rocket Propulsion Elements', author: 'George P. Sutton', notes: '' },
   { id: 'becoming', title: 'Becoming', author: 'Michelle Obama', notes: '' },
   { id: 'something-deeply-hidden', title: 'Something Deeply Hidden', author: 'Sean Caroll', notes: '' },
