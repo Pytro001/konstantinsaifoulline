@@ -114,15 +114,15 @@ const BOOKS = [
   { id: 'evolution-3-die-quelle-des-lebens', title: 'Evolution 3', author: 'Thomas Thiemeyer', notes: '' },
   { id: 'evolution-2-der-turm-der-gefangenen', title: 'Evolution 2', author: 'Thomas Thiemeyer', notes: '' },
   { id: 'evolution-1-die-stadt-der-ueberlebenden', title: 'Evolution 1', author: 'Thomas Thiemeyer', notes: '' },
+  { id: 'solo-leveling-3', title: 'Solo Leveling 3', author: 'Chugong', notes: '' },
+  { id: 'solo-leveling-2', title: 'Solo Leveling 2', author: 'Chugong', notes: '' },
+  { id: 'solo-leveling-1', title: 'Solo Leveling 1', author: 'Chugong', notes: '' },
   { id: 'mostly-harmless', title: 'Mostly Harmless', author: 'Douglas Adams', notes: '' },
   { id: 'so-long-and-thanks-for-all-the-fish', title: 'So Long and Thanks For All the Fish', author: 'Douglas Adams', notes: '' },
   { id: 'life-the-universe-and-everything', title: 'Life the Universe and Everything', author: 'Douglas Adams', notes: '' },
   { id: 'the-restaurant-at-the-end-of-the-universe', title: 'The Restaurant at the End of the Universe', author: 'Douglas Adams', notes: '' },
   { id: 'the-hitchhikers-guide-to-the-galaxy', title: "The Hitchhiker's guide to the galaxy", author: 'Douglas Adams', notes: '' },
   { id: 'ijon-tichy-raumpilot', title: 'Ijon Tichy Raumpilot', author: 'Stanisław Lem', notes: '' },
-  { id: 'solo-leveling-3', title: 'Solo Leveling 3', author: 'Chugong', notes: '' },
-  { id: 'solo-leveling-2', title: 'Solo Leveling 2', author: 'Chugong', notes: '' },
-  { id: 'solo-leveling-1', title: 'Solo Leveling 1', author: 'Chugong', notes: '' },
 ];
 
 if (typeof window !== 'undefined') {
