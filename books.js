@@ -120,6 +120,9 @@ const BOOKS = [
   { id: 'the-restaurant-at-the-end-of-the-universe', title: 'The Restaurant at the End of the Universe', author: 'Douglas Adams', notes: '' },
   { id: 'the-hitchhikers-guide-to-the-galaxy', title: "The Hitchhiker's guide to the galaxy", author: 'Douglas Adams', notes: '' },
   { id: 'ijon-tichy-raumpilot', title: 'Ijon Tichy Raumpilot', author: 'Stanisław Lem', notes: '' },
+  { id: 'solo-leveling-3', title: 'Solo Leveling 3', author: 'Chugong', notes: '' },
+  { id: 'solo-leveling-2', title: 'Solo Leveling 2', author: 'Chugong', notes: '' },
+  { id: 'solo-leveling-1', title: 'Solo Leveling 1', author: 'Chugong', notes: '' },
 ];
 
 if (typeof window !== 'undefined') {
