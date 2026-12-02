@@ -8,6 +8,7 @@
   var PATH_MARGIN = 420;
 
   var CATALOG = [
+    { id: 'Lq3yFJadFJc', label: 'Craig Scarborough', topic: 'Formula 1 car design', title: 'How Formula 1 Teams Build a Winning Car | Craig Scarborough', note: 'Craig Scarborough, who has covered F1 technology since 2000, on how teams design a winning car, why aerodynamics dominates, and what AI means for the sport.', motif: 'machines', published: '2026-06-30T12:28:05Z', date: '02 Dec' },
     { id: '_b97_gMxvTY', label: 'Aaron Ong', topic: 'Bringing manufacturing back', title: 'What It Takes to Bring Manufacturing Back to America | Aaron Ong (SpaceX, Tesla, Blue Origin)', note: 'Aaron Ong, who worked at SpaceX, Tesla and Blue Origin, on what it takes to bring manufacturing back to America.', motif: 'industry', published: '2026-11-25T22:48:22Z', date: '25 Nov' },
     { id: '3APj4tZ3w8E', label: 'David Patterson', topic: 'Nvidia vs Google TPU', title: 'Nvidia vs Google TPU \u2014 Who Actually Wins? | Turing Award Winner David Patterson', note: 'Turing Award winner David Patterson on Nvidia against Google\u2019s TPU, and who actually wins.', motif: 'machines', published: '2026-11-11T20:15:04Z', date: '11 Nov' },
     { id: 'lBeoQXAPJJY', label: 'Matt Parlmer', topic: 'Out-building China', title: 'China Is Out-Building America. Here\u2019s the Fix | Matt Parlmer, GenFab', note: 'Matt Parlmer of GenFab on why American manufacturing got too expensive, and how to build faster than China again.', motif: 'industry', published: '2026-11-01T19:00:03Z', date: '01 Nov' },
@@ -107,17 +108,7 @@
     return 'https://www.youtube.com/watch?v=' + encodeURIComponent(episode.id);
   }
 
-  var COVERS = {
-    '5lroz9Wg5QI': true,
-    '6V_ACIA47-k': true,
-    'CFpKRfGyZWQ': true,
-    'D45UtYEQxS0': true,
-    'GvvK0E_yO6Y': true,
-    'JU3owSfVe5E': true,
-    'MO8nQZfo2TM': true,
-    'QDgwstGHhZo': true,
-    'bnI0JL5Pfw0': true
-  };
+  var COVERS = {};
 
   function thumb(id, quality) {
     return 'https://i.ytimg.com/vi/' + id + '/' + (quality || 'maxresdefault') + '.jpg';
