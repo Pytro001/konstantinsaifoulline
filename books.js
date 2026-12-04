@@ -5,6 +5,7 @@
 //    the card title renders in the same gray as the rest (no special styling).
 //  • The cover lives at assets/books/<id>.jpg.
 const BOOKS = [
+  { id: 'power-play', title: 'Power Play', author: 'Tim Higgins', notes: '' },
   { id: 'apple-in-china', title: 'Apple in China', author: 'Patrick McGee', notes: '' },
   { id: 'the-perfectionists', title: 'The Perfectionists', author: 'Simon Winchester', notes: '' },
   { id: '38-letters', title: '38', author: 'John D. Rockefeller', notes: '' },
