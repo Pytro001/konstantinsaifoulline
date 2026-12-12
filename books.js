@@ -5,6 +5,9 @@
 //    the card title renders in the same gray as the rest (no special styling).
 //  • The cover lives at assets/books/<id>.jpg.
 const BOOKS = [
+  { id: 'the-iliad', title: 'The Iliad', author: 'Homer', notes: '' },
+  { id: 'genghis-khan', title: 'Genghis Khan', author: 'Jack Weatherford', notes: '' },
+  { id: 'the-skeptics-guide-to-the-universe', title: "The Skeptics' Guide to the Universe", author: 'Steven Novella', notes: '' },
   { id: 'freedoms-forge', title: 'Freedom\'s Forge', author: 'Arthur Herman', notes: '' },
   { id: 'the-philosopher-in-the-valley', title: 'The Philosopher in the Valley', author: 'Michael Steinberger', notes: '' },
   { id: 'chip-war', title: 'Chip War', author: 'Chris Miller', notes: '' },
