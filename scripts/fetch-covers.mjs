@@ -11,6 +11,7 @@ const OUT_DIR = path.join(__dirname, '../assets/books');
 const TIMEOUT_MS = 25000;
 
 const SEARCH_OVERRIDES = {
+  'dark-matter': { title: 'Dark Matter', author: 'Blake Crouch' },
   'genghis-khan': { title: 'Genghis Khan and the Making of the Modern World', author: 'Jack Weatherford' },
   'the-skeptics-guide-to-the-universe': { title: "The Skeptics' Guide to the Universe", author: 'Steven Novella' },
   'the-iliad': { title: 'The Iliad', author: 'Homer' },
