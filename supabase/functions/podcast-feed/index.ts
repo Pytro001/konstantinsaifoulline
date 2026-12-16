@@ -16,6 +16,7 @@ const CORS: Record<string, string> = {
 };
 
 const KNOWN_VIDEO_IDS: Record<string, string> = {
+  'manufacturing 1 000 000 optimus robots next year scott walter': '7ej5A5wHEr0',
   'what it takes to bring manufacturing back to america aaron ong spacex tesla blue origin': '_b97_gMxvTY',
   'nvidia vs google tpu who actually wins turing award winner david patterson': '3APj4tZ3w8E',
   'china is out building america here s the fix matt parlmer genfab': 'lBeoQXAPJJY',
