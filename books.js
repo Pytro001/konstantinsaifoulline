@@ -5,6 +5,8 @@
 //    the card title renders in the same gray as the rest (no special styling).
 //  • The cover lives at assets/books/<id>.jpg.
 const BOOKS = [
+  { id: 'shoe-dog', title: 'Shoe Dog', author: 'Phil Knight', notes: '' },
+  { id: 'gezeiten-des-geistes', title: 'Gezeiten des Geistes', author: 'David Gelernter', notes: '' },
   { id: 'the-iliad', title: 'The Iliad', author: 'Homer', notes: '' },
   { id: 'genghis-khan', title: 'Genghis Khan', author: 'Jack Weatherford', notes: '' },
   { id: 'the-skeptics-guide-to-the-universe', title: "The Skeptics' Guide to the Universe", author: 'Steven Novella', notes: '' },
